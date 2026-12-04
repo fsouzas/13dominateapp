@@ -1451,9 +1451,9 @@
 			"ja": "スペードのエース、アザレア",
 			"es": ""
 		},
-		"background": "res://assets/standing_destaque/aurora_legacy/aurora_legacy_bg.png",
-		"front": "res://assets/standing_destaque/aurora_legacy/aurora_legacy_front.png",
-		"standing": "res://assets/standing_destaque/aurora_legacy/aurora_legacy_standing.png",
+		"background": "",
+		"front": "",
+		"standing": "",
 		"color": "432887"
 	},
 	"babaza_bloodbeat": {
